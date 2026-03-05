@@ -21,15 +21,17 @@ const navItems = [
   { name: 'Suppliers', href: '/suppliers', icon: Truck },
   { name: 'Reports', href: '/reports', icon: BarChart3 },
   { name: 'User Management', href: '/users', icon: Users },
+  { name: 'Settings', href: '/settings', icon: Settings },
 ];
 
 export function Sidebar() {
   const pathname = usePathname();
 
   return (
-    <div className="flex flex-col h-full bg-white border-r border-border w-64 shadow-sm">
-      <div className="flex items-center justify-center h-20 border-b border-border">
-        <h1 className="text-2xl font-bold text-primary tracking-tight">Invt<span className="text-accent">Pro</span></h1>
+    <div className="flex flex-col h-full bg-card border-r border-border w-64 shadow-sm">
+      <div className="flex flex-col items-center justify-center h-20 border-b border-border">
+        <h1 className="text-xl font-bold text-primary tracking-tight">Carly</h1>
+        <p className="text-[10px] uppercase font-bold text-accent tracking-[0.2em]">General Hardware</p>
       </div>
       
       <nav className="flex-1 overflow-y-auto py-6 px-4 space-y-2">
@@ -42,7 +44,7 @@ export function Sidebar() {
               className={cn(
                 "flex items-center gap-3 px-4 py-3 rounded-lg text-sm font-medium transition-colors",
                 isActive 
-                  ? "bg-primary text-white shadow-md" 
+                  ? "bg-primary text-primary-foreground shadow-md" 
                   : "text-muted-foreground hover:bg-muted hover:text-foreground"
               )}
             >
