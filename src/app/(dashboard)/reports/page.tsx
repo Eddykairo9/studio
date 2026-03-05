@@ -2,18 +2,14 @@
 
 import { useState } from 'react';
 import { 
-  BarChart3, 
   FileText, 
   Download, 
   Sparkles,
   Calendar,
-  Filter,
-  RefreshCw,
-  Search
+  RefreshCw
 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
-import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import { summarizeReport, AIReportSummarizationOutput } from '@/ai/flows/ai-report-summarization-flow';
 import { useToast } from '@/hooks/use-toast';
 import { 
@@ -36,7 +32,7 @@ const salesData = [
   { name: 'Plumbing', value: 15000 },
 ];
 
-const COLORS = ['#6689CC', '#4B33CC', '#818CF8', '#C7D2FE'];
+const COLORS = ['#F97316', '#EA580C', '#FB923C', '#FDBA74'];
 
 export default function ReportsPage() {
   const [summarizing, setSummarizing] = useState(false);
@@ -46,7 +42,6 @@ export default function ReportsPage() {
   const handleSummarize = async () => {
     setSummarizing(true);
     try {
-      // Simulation of report content
       const content = `Hardware Inventory Report Q1. Total products: 1200. Revenue: $120,500. 
         Top category: Tools (40%). 15 items frequently out of stock including drills and pine wood.
         Supplier lead times increased by 2 days on average.`;
@@ -97,7 +92,7 @@ export default function ReportsPage() {
                 <XAxis type="number" hide />
                 <YAxis dataKey="name" type="category" stroke="#64748B" fontSize={12} tickLine={false} axisLine={false} />
                 <RechartsTooltip cursor={{fill: 'transparent'}} />
-                <Bar dataKey="value" fill="#6689CC" radius={[0, 4, 4, 0]} barSize={32} />
+                <Bar dataKey="value" fill="hsl(var(--primary))" radius={[0, 4, 4, 0]} barSize={32} />
               </BarChart>
             </ResponsiveContainer>
           </CardContent>
