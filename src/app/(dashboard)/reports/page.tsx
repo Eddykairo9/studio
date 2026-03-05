@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from 'react';
+import { useState } from 'export default function ReportsPage() {';
 import { 
   FileText, 
   Download, 
@@ -136,7 +136,7 @@ export default function ReportsPage() {
         </Card>
       </div>
 
-      <Card className="bg-white border-primary/20 shadow-md">
+      <Card className="border-primary/20 shadow-md">
         <CardHeader className="flex flex-row items-center justify-between">
           <div>
             <CardTitle className="flex items-center gap-2 text-primary">

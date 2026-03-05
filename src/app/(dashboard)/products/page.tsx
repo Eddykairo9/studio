@@ -53,7 +53,7 @@ export default function ProductsPage() {
         </Button>
       </div>
 
-      <div className="flex flex-col sm:flex-row gap-4 justify-between bg-white p-4 rounded-lg shadow-sm">
+      <div className="flex flex-col sm:flex-row gap-4 justify-between bg-card p-4 rounded-lg shadow-sm border">
         <div className="relative w-full sm:w-80">
           <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-muted-foreground" />
           <Input 
@@ -75,7 +75,7 @@ export default function ProductsPage() {
         </div>
       </div>
 
-      <div className="bg-white rounded-lg shadow-sm border overflow-hidden">
+      <div className="bg-card rounded-lg shadow-sm border overflow-hidden">
         <Table>
           <TableHeader>
             <TableRow className="bg-muted/30">

@@ -39,7 +39,7 @@ export default function SuppliersPage() {
         </Button>
       </div>
 
-      <div className="flex bg-white p-4 rounded-lg shadow-sm border">
+      <div className="flex bg-card p-4 rounded-lg shadow-sm border">
         <div className="relative w-full max-w-md">
           <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-muted-foreground" />
           <Input 
